@@ -16,7 +16,7 @@
     "@astrojs/rss": "^4.0.7",
     "@astrojs/sitemap": "^3.1.6",
     "@astrojs/tailwind": "^5.1.0",
-    "astro": "^4.12.0",
+    "astro": "^5.15.9",
     "shepherd.js": "workspace:*",
     "tailwindcss": "^3.4.3",
     "typescript": "^5.5.3"
